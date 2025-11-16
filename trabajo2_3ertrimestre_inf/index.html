@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>Inscripciones</title>
+</head>
+<body>
+
+<h1>Inscripciones a talleres</h1>
+
+<div class="contenedor">
+    {% for ins in inscripciones %}
+    <div class="card">
+        <img src="{{ ins.url_foto_perfil }}" alt="Foto" class="foto">
+        <h2>{{ ins.nombre }} {{ ins.apellido }}</h2>
+        <p><strong>Taller:</strong> {{ ins.taller }}</p>
+        <p><strong>Edad:</strong> {{ ins.edad }}</p>
+        <p><strong>ID Alumno:</strong> {{ ins.id_alumno }}</p>
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>
